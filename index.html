@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Pixel Gallery</title>
+        <link rel="icon" type="image/jpeg" href="public/gallery.png">
+        <style>
+             body{
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background-color: #f4f4f4;
+            }
+        </style>
+    </head>
+        
+    <body>
+
+        <!-- Header -->
+        <header>
+            <nav style="position: fixed; top: 0; left: 0; width: 100%; background-color: black; padding: 1rem; z-index: 1000;">
+                <ul style="display: flex; justify-content: flex-end; gap: 2rem; list-style: none; margin: 0; padding-right: 30px;">
+                    <li><a href="#home" style="color: white; text-decoration: none;">Home</a></li>
+                    <li><a href="#about" style="color: white; text-decoration: none;">About</a></li>
+                    <li><a href="#gallery" style="color: white; text-decoration: none;">Gallery</a></li>
+                    <li><a href="#contact" style="color: white; text-decoration: none;">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!-- Main -->
+        <main style="margin-top: 70px;">
+
+            <!-- Hero Section -->
+            <section id="home" class="hero" style="height:100vh; background:url('public/mountains.jpg'); background-size:cover; background-position:center; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; color:#0d0d1a; padding:20px;">
+                <h1 style="font-size: 55px; margin-bottom: 20px;">Welcome to My Image Gallery</h1>
+
+                <p style="max-width: 900px; font-size: 22px; line-height: 1.6; color: #f4f4f4;">
+                    Discover a world of creativity, colors, and unforgettable moments through our beautiful image collection.
+                    From nature's beauty to artistic photography, explore stunning visuals that capture inspiration,
+                    emotion, and imagination all in one place.
+                </p>
+
+                <button onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})"
+                        style="padding: 14px 30px; font-size: 18px; background: gold; border: none; border-radius: 30px; cursor: pointer; margin-top: 20px;">
+                    Explore Gallery
+                </button>
+            </section>
+
+            <!-- About Section -->
+            <section id="about" style="padding:70px 40px; text-align:center; background:#0d0d1a;">
+                <h2 style="font-size: 42px; color: red;">About Our Gallery</h2>
+
+                <p style="max-width: 1000px; margin: 20px auto; font-size: 18px; line-height: 1.8; color: white;">
+                    Welcome to My Image Gallery, a creative space designed to showcase beautiful moments, stunning photography,
+                    and inspiring visual collections from different categories. This gallery is created to provide visitors
+                    with an engaging experience where they can explore nature, travel, lifestyle, and artistic images
+                    all in one place.
+                </p>
+
+                <p style="max-width: 1000px; margin: 20px auto; font-size: 18px; line-height: 1.8; color: white;">
+                    Our goal is to present a collection of high-quality images that capture emotions, creativity,
+                    and unforgettable memories. Every image tells a unique story — from breathtaking landscapes
+                    and vibrant cityscapes to peaceful natural scenes and artistic photography.
+                </p>
+
+                <p style="max-width: 1000px; margin: 20px auto; font-size: 18px; line-height: 1.8; color: white;">
+                    Thank you for visiting My Image Gallery. We hope our collection brings you inspiration,
+                    creativity, and appreciation for the beauty captured through photography.
+                </p>
+            </section>
+
+            <!-- Gallery Section -->
+            <section id="gallery" style="padding:70px 30px; background:black;">
+                <h2 style="text-align: center; font-size: 42px; color: blue;">Gallery</h2>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; padding: 2rem;">
+
+                    <div style="background:white; padding:15px; border-radius:10px; text-align:center; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+                        <img src="public/person1.jpg" alt="Person" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+                        <h3>Portrait Collection</h3>
+                        <p>Explore beautiful portrait photography with creative expressions and memorable moments.</p>
+                        <button onclick="window.open('public/person1.jpg')" style="padding:10px 20px; background:black; color:white; border:none; border-radius:5px; cursor:pointer;">
+                            View Image
+                        </button>
+                    </div>
+
+                    <div style="background:white; padding:15px; border-radius:10px; text-align:center; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+                        <img src="public/person2.jpg" alt="Gallery" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+                        <h3>Creative Gallery</h3>
+                        <p>Discover stunning visual collections filled with creativity, style, and inspiration.</p>
+                        <button onclick="window.open('public/person2.jpg')" style="padding:10px 20px; background:black; color:white; border:none; border-radius:5px; cursor:pointer;">
+                            View Image
+                        </button>
+                    </div>
+
+                    <div style="background:white; padding:15px; border-radius:10px; text-align:center; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+                        <img src="public/images.jpg" alt="Lifestyle" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+                        <h3>Lifestyle Moments</h3>
+                        <p>Enjoy memorable lifestyle photography that captures daily beauty and inspiration.</p>
+                        <button onclick="window.open('public/images.jpg')" style="padding:10px 20px; background:black; color:white; border:none; border-radius:5px; cursor:pointer;">
+                            View Image
+                        </button>
+                    </div>
+
+                    <div style="background:white; padding:15px; border-radius:10px; text-align:center; box-shadow:0 4px 10px rgba(0,0,0,0.2);">
+                        <img src="public/nature.jpg" alt="Nature" style="width:100%; height:220px; object-fit:cover; border-radius:8px;">
+                        <h3>Nature Collection</h3>
+                        <p>Experience the beauty of nature through landscapes, greenery, and peaceful scenes.</p>
+                        <button onclick="window.open('public/nature.jpg')" style="padding:10px 20px; background:black; color:white; border:none; border-radius:5px; cursor:pointer;">
+                            View Image
+                        </button>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" style="padding:80px 50px; background:#0d0d1a; color:white;">
+                <h2 style="text-align:center; font-size:48px; color:aqua;">Get In Touch</h2>
+
+                <p style="text-align:center; color:#b0b0c3;">
+                    Feel free to reach out for collaborations or just a friendly hello
+                </p>
+
+                <div style="max-width:1100px; margin:auto; display:grid; grid-template-columns:1fr 1.6fr; gap:60px; margin-top:40px;">
+
+                    <div>
+                        <h3>Contact Information</h3>
+                        <p>Vijayawada, India</p>
+                        <p>Email: veerlapatiabhiram@gmail.com</p>
+                        <p>Phone: +91 8341682118</p>
+                    </div>
+
+                    <div>
+                        <form action="https://formspree.io/f/mbdwdawp" method="POST" style="display:flex; flex-direction:column; gap:18px;">
+
+                            <input type="text" name="name" placeholder="Your Name" required
+                                   style="padding:14px; border-radius:10px; border:none;">
+
+                            <input type="email" name="email" placeholder="Your Email" required
+                                   style="padding:14px; border-radius:10px; border:none;">
+
+                            <input type="text" name="subject" placeholder="Subject" required
+                                   style="padding:14px; border-radius:10px; border:none;">
+
+                            <textarea name="message" rows="6" placeholder="Your Message" required
+                                      style="padding:14px; border-radius:10px; border:none;"></textarea>
+
+                            <button type="submit"
+                                    style="padding:14px 30px; background:linear-gradient(135deg, #a78bfa, #67e8f9); color:black; border:none; border-radius:50px; font-size:18px; font-weight:bold; cursor:pointer;">
+                                Send Message
+                            </button>
+
+                        </form>
+                    </div>
+
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer style="background:black; color:white; text-align:center; padding:20px;">
+            <p>© 2026 My Image Gallery | Designed by Abhiram</p>
+        </footer>
+
+    </body>
+</html>
